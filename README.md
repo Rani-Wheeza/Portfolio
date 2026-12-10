@@ -1,22 +1,12 @@
-# Rani Wheeza | Portfolio
+# Rani Wheeza portfolio
 
-🚧 **Work in progress.** My portfolio website is on its way.
+Plain HTML, CSS and JavaScript, so there is nothing to install.
 
-I'm a third-year Computing with Games Development student at Munster Technological University, Kerry Campus. This site will show my games, software and research projects.
+- `index.html`: the home page
+- `projects/`: one page for each project
+- `assets/style.css`: colours and layout (colours are at the top)
+- `assets/main.js`: animation, theme switch and the 3D letter
+- `assets/img/`: pictures and videos
 
-## Coming soon
-
-- [ ] Project pages with pictures and videos
-- [ ] An interactive 3D model I made for my Computer Graphics module
-- [ ] Light and dark mode
-- [ ] Writing and research
-- [ ] Games
-
-## Built with
-
-HTML, CSS and JavaScript
-
-## Contact
-
-- [GitHub](https://github.com/Rani-Wheeza)
-- [LinkedIn](https://www.linkedin.com/in/rani-wheeza-computing-streams-game-development)
+To add a picture, open a project page and look for `ADD PICTURES OR VIDEO HERE`.
+To add an article, open `index.html` and look for `To add an article`.

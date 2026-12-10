@@ -6,7 +6,7 @@ const tb=$('#theme'),label=()=>{tb.textContent=dark()?'Light':'Dark';tb.setAttri
 const flip=()=>{root.dataset.theme=dark()?'light':'dark';save('theme',root.dataset.theme);label()};
 tb.onclick=()=>document.startViewTransition?document.startViewTransition(flip):flip();sys.addEventListener('change',label);label();
 let still=load('motion')==='off'||(load('motion')!=='on'&&matchMedia('(prefers-reduced-motion:reduce)').matches);
-const mb=$('#motion'),setStill=()=>{root.classList.toggle('still',still);mb.textContent=still?'Play':'Pause';mb.setAttribute('aria-label',(still?'Play':'Pause')+' animations')};
+const mb=$('#motion'),setStill=()=>{root.classList.toggle('still',still);mb.textContent=still?'Play':'Pause';mb.setAttribute('aria-label',(still?'Play':'Pause')+' animations');document.querySelectorAll('video[loop]').forEach(v=>still?v.pause():v.play().catch(()=>{}))};
 mb.onclick=()=>{still=!still;save('motion',still?'off':'on');setStill();window.dispatchEvent(new Event('motion'))};setStill();
 $$('.chips button').forEach(b=>b.onclick=()=>{const f=b.dataset.f;$$('.chips button').forEach(x=>x.setAttribute('aria-pressed',x===b));
   const go=()=>{$('.cards').classList.toggle('only',f!=='all');$$('.card').forEach(c=>c.hidden=f!=='all'&&c.dataset.k!==f)};go()});
