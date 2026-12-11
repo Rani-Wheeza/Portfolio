@@ -1,12 +1,15 @@
-# Rani Wheeza portfolio
+# Rani Wheeza | Portfolio
 
-Plain HTML, CSS and JavaScript, so there is nothing to install.
+My portfolio website: games, software and research projects.
 
-- `index.html`: the home page
+**Live site:** https://rani-wheeza.github.io/Portfolio/
+
+Built with HTML, CSS and JavaScript, so there is nothing to install.
+
+- `index.html`: home page
+- `projects.html`: all projects
+- `leadership.html`: roles and community work
 - `projects/`: one page for each project
-- `assets/style.css`: colours and layout (colours are at the top)
-- `assets/main.js`: animation, theme switch and the 3D letter
-- `assets/img/`: pictures and videos
+- `assets/`: styles, scripts, pictures and videos
 
 To add a picture, open a project page and look for `ADD PICTURES OR VIDEO HERE`.
-To add an article, open `index.html` and look for `To add an article`.
